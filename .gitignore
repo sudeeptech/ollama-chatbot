@@ -1,0 +1,31 @@
+# Python cache files
+__pycache__/
+*.pyc
+
+# Python virtual environments
+.venv/
+venv/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Backup files
+*.backup
+*.bak
+
+# IDE settings
+.vscode/
+.idea/
+
+# Log files
+*.log
+
+# AWS and SSH private keys
+*.pem
+*.key
+
+# Operating system files
+.DS_Store
+Thumbs.db
