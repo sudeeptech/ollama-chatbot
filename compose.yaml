@@ -1,0 +1,34 @@
+services:
+
+  ollama:
+    image: ollama/ollama:latest
+    restart: unless-stopped
+
+    volumes:
+      - ollama_data:/root/.ollama
+
+    networks:
+      - ai-network
+
+  chatbot:
+    build: .
+    restart: unless-stopped
+
+    environment:
+      OLLAMA_URL: http://ollama:11434
+      OLLAMA_MODEL: llama3.2:1b
+
+    ports:
+      - "127.0.0.1:8502:8501"
+
+    depends_on:
+      - ollama
+
+    networks:
+      - ai-network
+
+networks:
+  ai-network:
+
+volumes:
+  ollama_data:
