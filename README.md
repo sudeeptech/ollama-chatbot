@@ -1,2 +1,2 @@
 # ollama-chatbot
-Generative AI project
+Generative AI Chatbot using Ollama, Streamlit, Python and Docker
